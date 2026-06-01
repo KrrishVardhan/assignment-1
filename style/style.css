@@ -1,0 +1,289 @@
+:root {
+    --background: oklch(0.2673 0.0486 219.8169);
+    --foreground: oklch(69.79% 0.01592 197.07);
+    --card: oklch(0.3092 0.0518 219.6516);
+    --card-foreground: oklch(0.6979 0.0159 196.7940);
+    --primary: oklch(0.5924 0.2025 355.8943);
+    --primary-foreground: oklch(1.0000 0 0);
+    --secondary: oklch(0.6437 0.1019 187.3840);
+    --secondary-foreground: oklch(1.0000 0 0);
+    --muted: oklch(0.5230 0.0283 219.1365);
+    --muted-foreground: oklch(0.6979 0.0159 196.7940);
+    --accent: oklch(0.5808 0.1732 39.5003);
+    --accent-foreground: oklch(1.0000 0 0);
+    --destructive: oklch(0.5863 0.2064 27.1172);
+    --destructive-foreground: oklch(1.0000 0 0);
+    --border: oklch(0.5230 0.0283 219.1365);
+    --input: oklch(0.5230 0.0283 219.1365);
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    --radius: 0.2rem;
+    --shadow-color: hsl(0 0% 0%);
+    --spacing: 0.25rem;
+}
+
+* {
+    font-family: var(--font-sans);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--foreground);
+}
+
+.badge {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+    padding: 5px 10px;
+    font-size: 0.8em;
+    border-radius: var(--radius);
+}
+
+.green-badge {
+    background-color: var(--secondary);
+    color: var(--primary-foreground);
+    padding: 5px 10px;
+    font-size: 0.8em;
+    border-radius: var(--radius);
+}
+
+.pill {
+    background-color: rgba(211, 54, 130, 0.2);
+    color: var(--primary);
+    border-radius: 50px;
+    border-top-right-radius: var(--radius);
+    border-bottom-right-radius: var(--radius);
+    font-size: 0.7em;
+    padding: 5px 10px;
+}
+
+.green-pill {
+    background-color: var(--secondary);
+    color: var(--primary-foreground);
+}
+
+#pfp {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.flex {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    background-color: var(--card);
+    color: var(--card-foreground);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+small {
+    color: var(--muted-foreground);
+}
+
+main {
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+}
+
+section {
+    background-color: var(--card);
+    border-radius: var(--radius);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+input {
+    background-color: var(--input);
+    color: var(--primary-foreground);
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    width: 100%;
+}
+
+.employee-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+    border-radius: var(--radius);
+    height: 5vh;
+    color: var(--card-foreground);
+}
+
+.employee-details-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+#employee-list ul li {
+    background-color: var(--background);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+#employee-list {
+    margin-top: 12px;
+}
+
+.employee-status {
+    background-color: rgba(211, 54, 130, 0.2);
+    padding: 8px;
+    border-radius: var(--radius);
+    color: var(--primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.employee-role {
+    font-size: 0.9em;
+    color: var(--muted);
+}
+
+#buttons-panel {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.employee-info h3 {
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+#employee-search {
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+
+.employee-details {
+    height: 50%;
+    color: var(--muted-foreground);
+    font-size: 1.2em;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .employee-details {
+        width: 80%;
+    }
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: var(--radius);
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    color: var(--secondary-foreground);
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.details:hover {
+    background-color: var(--accent);
+    color: var(--accent-foreground);
+}
+
+.details {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+}
+
+.card {
+    background-color: var(--background);
+    color: var(--card-foreground);
+    border-radius: var(--radius);
+    padding: 20px;
+    border: 1px solid var(--border);
+    flex: 1;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.green-card {
+    background-color: rgba(42, 161, 152, 0.5);
+    color: var(--primary-foreground);
+    text-align: start;
+}
+
+.red-card {
+    background-color: rgba(203, 75, 22, 0.5);
+    color: var(--primary-foreground);
+    text-align: start;
+}
+
+.employee {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#employee-info {
+    margin-bottom: 20px;
+}
+
+.pills {
+    display: flex;
+    gap: 10px;
+}
+
+#payroll-details li+li {
+    border-top: 1px solid var(--border);
+}
+
+#payroll-details {
+    margin-top: 20px;
+}
+
+#payroll-details li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.net-pay {
+    font-weight: bold;
+    color: var(--secondary);
+}
